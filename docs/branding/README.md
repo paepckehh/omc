@@ -12,9 +12,9 @@ rounded squircle tile with an indigo→cyan gradient and a near-black glyph.
 | --- | --- |
 | `omc-icon.svg` | Primary app/social icon. Gradient tile, dark glyph. 512 × 512. |
 | `omc-mark.svg` | Glyph only, transparent background, gradient fill, check knocked out. Use on any background. |
-| `../hero-dark.svg` | Dark-theme animated README banner: brand lockup, value chips, command box and a live release pipeline. 1400 × 600. |
+| `../hero-dark.svg` | Dark-theme animated README banner: brand lockup, headline, value chips, command box and a numbered seven-step release pipeline. 1400 × 600. |
 | `../hero-light.svg` | Light-theme counterpart of `hero-dark.svg`. Same geometry, light palette. |
-| `../established-dark.svg` | Dark-theme release strip: established 2026, 67 tagged releases, current version, commit history. 1200 × 180. |
+| `../established-dark.svg` | Dark-theme release strip: established 2026, 70 tagged releases, current version, commit history. 1200 × 180. |
 | `../established-light.svg` | Light-theme counterpart of `established-dark.svg`. |
 | `../gophers/gopher-stage.svg` | **Indexer** — stages every change, holds the file cards. 200 × 190. |
 | `../gophers/gopher-scribe.svg` | **Scribe** — writes the commit message, wears the round glasses. |

@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/commits-SSH_signed-8B5CF6?style=for-the-badge&logo=openssh&logoColor=white" alt="SSH signed commits">
   <img src="https://img.shields.io/badge/FIDO2-ready-22D3EE?style=for-the-badge&logo=yubico&logoColor=white" alt="FIDO2 security keys">
   <img src="https://img.shields.io/badge/flags-0-EC4899?style=for-the-badge&logo=gnubash&logoColor=white" alt="Zero CLI flags">
-  <img src="https://img.shields.io/badge/releases-67-3FB950?style=for-the-badge&logo=git&logoColor=white" alt="67 tagged releases">
+  <img src="https://img.shields.io/badge/releases-70-3FB950?style=for-the-badge&logo=git&logoColor=white" alt="70 tagged releases">
   <a href="https://pkg.go.dev/paepcke.de/omc"><img src="https://pkg.go.dev/badge/paepcke.de/omc.svg" alt="Go Reference"></a>
   <a href="https://goreportcard.com/report/paepcke.de/omc"><img src="https://goreportcard.com/badge/paepcke.de/omc" alt="Go Report Card"></a>
 </p>
@@ -22,7 +22,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/established-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/established-light.svg">
-  <img src="docs/established-light.svg" width="100%" alt="omc: established in 2026, 67 tagged releases, v0.1.65, one static binary and zero flags">
+  <img src="docs/established-light.svg" width="100%" alt="omc: established in 2026, 70 tagged releases, v0.1.68, one static binary and zero flags">
 </picture>
 
 <h1 align="center">omc</h1>
@@ -173,7 +173,7 @@ Author: you <you@example.com>
      U1NIU0lHAAAAAQAAADMAAAALc3NoLWVk...
      -----END SSH SIGNATURE-----
 
-tag v0.1.65
+tag v0.1.68
 Tagger: you <you@example.com>
 
     fix: harden login against timing attacks
@@ -186,7 +186,7 @@ Verify any of it with stock git:
 
 ```console
 $ git verify-commit HEAD
-$ git tag -v v0.1.65
+$ git tag -v v0.1.68
 ```
 
 No dashboards, no service, no lock-in: your existing remote and your existing
@@ -374,7 +374,7 @@ carries the same signature over its canonical payload.
 ```console
 $ git log --show-signature -1
 $ git verify-commit HEAD
-$ git tag -v v0.1.65
+$ git tag -v v0.1.68
 ```
 
 ### Software keys
