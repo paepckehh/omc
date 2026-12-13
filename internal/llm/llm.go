@@ -186,11 +186,11 @@ func stripTagBlocks(s, opener, closer string) string {
 			return s
 		}
 		rest := s[i+len(opener):]
-		j := strings.Index(rest, closer)
-		if j < 0 {
+		_, after, ok := strings.Cut(rest, closer)
+		if !ok {
 			return s[:i]
 		}
-		s = s[:i] + rest[j+len(closer):]
+		s = s[:i] + after
 	}
 }
 

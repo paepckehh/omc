@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-labelledby="title desc">
   <title id="title">omc: one command, zero flags, every commit described, signed, semver-tagged and pushed</title>
-  <desc id="desc">A terminal command expands into a release pipeline: stage, diff, describe, sign, commit, tag and push, with a signer gopher and a real commit receipt.</desc>
+  <desc id="desc">A terminal command expands into a release pipeline: stage, diff, describe, sign, commit, tag and push, with a real commit receipt.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset=".55" stop-color="#eef2ff"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
     <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset=".45" stop-color="#0891b2"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
@@ -39,14 +39,14 @@
 
   <text x="72" y="224" class="sans" font-size="38" font-weight="800" letter-spacing="-1.1" fill="#0f172a">One command.</text>
   <text x="72" y="266" class="sans" font-size="38" font-weight="800" letter-spacing="-1.1" fill="url(#brand)">Zero flags.</text>
-  <text x="72" y="296" class="sans" font-size="17.5" fill="#475569">Stage, describe, sign, tag and push in one run.</text>
-  <text x="72" y="319" class="sans" font-size="17.5" fill="#475569">Pure Go, one static binary, no git at runtime.</text>
+  <text x="72" y="292" class="sans" font-size="17.5" fill="#475569">Stage, describe, sign, tag and push in one run.</text>
+  <text x="72" y="315" class="sans" font-size="17.5" fill="#475569">Pure Go, one static binary, no git at runtime.</text>
 
-  <rect x="72" y="318" width="88" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="116.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">pure Go</text>
-    <rect x="170" y="318" width="126" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="233.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">no git binary</text>
-    <rect x="306" y="318" width="108" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="360.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">SSH signed</text>
-    <rect x="424" y="318" width="76" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="462.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">FIDO2</text>
-    <rect x="510" y="318" width="100" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="560.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">zero flags</text>
+  <rect x="72" y="330" width="88" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="116.0" y="350" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">pure Go</text>
+    <rect x="170" y="330" width="126" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="233.0" y="350" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">no git binary</text>
+    <rect x="306" y="330" width="108" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="360.0" y="350" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">SSH signed</text>
+    <rect x="424" y="330" width="76" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="462.0" y="350" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">FIDO2</text>
+    <rect x="510" y="330" width="100" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="560.0" y="350" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">zero flags</text>
 
   <!-- command box -->
   <g filter="url(#shadow)">
@@ -69,8 +69,8 @@
   <text x="684" y="94" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">release pipeline</text>
   <text x="684" y="114" class="mono" font-size="11" fill="#475569">every commit leaves a receipt</text>
   <g>
-    <circle cx="1240" cy="92" r="4.5" fill="#15803d"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
-    <text x="1254" y="96" class="mono" font-size="10.5" font-weight="700" fill="#15803d" letter-spacing=".6">SIGNED · TAGGED</text>
+    <circle cx="1209" cy="92" r="4.5" fill="#15803d"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="1326" y="96" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#15803d" letter-spacing=".6">SIGNED · TAGGED</text>
   </g>
 
   <line x1="700" y1="128" x2="700" y2="428" stroke="#e2e8f0" stroke-width="2"/>
@@ -164,32 +164,5 @@
     <path d="M1009 481l4 4 8-9" fill="none" stroke="#15803d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- gopher -->
-
-<g transform="translate(536 352) scale(.80)">
-  <circle cx="60" cy="62" r="56" fill="#ffffff" stroke="#4f46e5" stroke-width="3"/>
-  <circle cx="60" cy="62" r="56" fill="none" stroke="#0891b2" stroke-width="1.2" opacity=".7"/>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5.5s" repeatCount="indefinite"/>
-    <path d="M33 58 Q29 22 60 22 Q91 22 87 58 L90 92 Q90 104 78 104 H42 Q30 104 30 92 Z" fill="#4f46e5" stroke="#312e81" stroke-width="2.5" stroke-linejoin="round"/>
-    <circle cx="34" cy="32" r="8" fill="#f9a8d4" stroke="#312e81" stroke-width="2"/>
-    <circle cx="86" cy="32" r="8" fill="#f9a8d4" stroke="#312e81" stroke-width="2"/>
-    <ellipse cx="60" cy="84" rx="19" ry="14" fill="#e0e7ff"/>
-    <ellipse cx="48" cy="52" rx="7" ry="10" fill="#fff"><animate attributeName="ry" values="10;10;1.2;10" keyTimes="0;.9;.94;1" dur="5.6s" repeatCount="indefinite"/></ellipse>
-    <ellipse cx="72" cy="52" rx="7" ry="10" fill="#fff"><animate attributeName="ry" values="10;10;1.2;10" keyTimes="0;.9;.94;1" dur="6.4s" repeatCount="indefinite"/></ellipse>
-    <circle cx="48.4" cy="56" r="2.5" fill="#1f2937"><animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.94;1" dur="5.6s" repeatCount="indefinite"/></circle>
-    <circle cx="71.6" cy="56" r="2.5" fill="#1f2937"><animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.94;1" dur="6.4s" repeatCount="indefinite"/></circle>
-    <ellipse cx="60" cy="62" rx="4.4" ry="2.8" fill="#4338ca"/>
-    <path d="M55.5 67 H60 V77 H55.5 Z M60 67 H64.5 V77 H60 Z" fill="#fff"/>
-    <path d="M20 62 L28 74 L44 82 L28 84 L14 74 Z" fill="#0891b2" stroke="#0e7490" stroke-width="2"/>
-    <path d="M24 74 L30 76 L41 70" fill="none" stroke="#a7f3d0" stroke-width="2.6" stroke-linecap="round"/>
-    <g transform="translate(90 56) rotate(-10)">
-      <rect width="15" height="30" rx="5" fill="#fbbf24" stroke="#b45309" stroke-width="1.6"/>
-      <circle cx="7.5" cy="9" r="3.6" fill="#78350f"/>
-      <circle cx="7.5" cy="9" r="6.4" fill="none" stroke="#fef3c7" stroke-width="1.2"><animate attributeName="r" values="6.4;11;6.4" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.6s" repeatCount="indefinite"/></circle>
-    </g>
-  </g>
-</g>
-
-  <text x="660" y="586" class="sans" font-size="11.5" fill="#64748b" text-anchor="middle">always degrades, never blocks — local work is never lost</text>
+  <text x="700" y="586" class="sans" font-size="11.5" fill="#64748b" text-anchor="middle">always degrades, never blocks — local work is never lost</text>
 </svg>

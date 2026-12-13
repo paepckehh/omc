@@ -71,6 +71,7 @@ import (
 	"errors"
 	"fmt"
 	"os"
+	"slices"
 	"strings"
 	"time"
 	"unicode/utf8"
@@ -644,13 +645,7 @@ func lockfileOnly(files []string) bool {
 // change set pass through unchanged, as do messages that already mention
 // the lockfile (case-insensitive, so "Flake.Lock" counts).
 func mentionLockfileUpdate(msg gitops.CommitMessage, files []string) gitops.CommitMessage {
-	lockfile := false
-	for _, f := range files {
-		if gitops.IsLockfile(f) {
-			lockfile = true
-			break
-		}
-	}
+	lockfile := slices.ContainsFunc(files, gitops.IsLockfile)
 	if !lockfile {
 		return msg
 	}

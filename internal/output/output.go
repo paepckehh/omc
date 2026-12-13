@@ -872,7 +872,7 @@ func (u *UI) Summary(subject, body string) {
 			u.emit(u.Out, "INFO", "msg", "body:")
 			// Blank body lines (LLM output loves paragraph breaks) are
 			// dropped: the flat log must never contain empty lines.
-			for _, line := range strings.Split(body, "\n") {
+			for line := range strings.SplitSeq(body, "\n") {
 				line = strings.TrimSuffix(line, "\r")
 				if strings.TrimSpace(line) != "" {
 					fmt.Fprintln(u.Out, line)

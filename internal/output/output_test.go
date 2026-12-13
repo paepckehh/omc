@@ -182,7 +182,7 @@ func TestSpinnerNonTTY(t *testing.T) {
 	if !strings.Contains(got, "condensing to TL;DR") {
 		t.Errorf("missing update caption, got: %q", got)
 	}
-	for _, line := range strings.Split(got, "\n") {
+	for line := range strings.SplitSeq(got, "\n") {
 		if strings.Contains(line, "condensing to TL;DR") && !strings.Contains(line, "ollama") {
 			t.Errorf("update phase lost its step name, got: %q", line)
 		}

@@ -44,6 +44,9 @@ func TestMainEndToEnd(t *testing.T) {
 	cmd := exec.Command(bin)
 	cmd.Dir = repoDir
 	cmd.Env = append(os.Environ(),
+		"OLLAMA_DESC_URL=http://127.0.0.1:1",
+		"OPENAPI_URL=http://127.0.0.1:1",
+		"OPENAPI_DESC_URL=http://127.0.0.1:1",
 		"GIT_AUTHOR_NAME=E2E User",
 		"GIT_AUTHOR_EMAIL=e2e@example.com",
 		"GIT_COMMITTER_NAME=E2E User",
