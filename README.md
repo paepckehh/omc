@@ -120,21 +120,38 @@ flowchart LR
     B --> C[🔍 read the diff<br/>HEAD tree → index]
     C --> D{nothing changed?}
     D -- yes --> PP[🚀 push pending tags<br/>only if configured]
-    D -- no --> E{message source}
+    style D stroke:#db2777,stroke-width:2px
+```
+
+```mermaid
+flowchart LR
+    D{nothing changed?} -- no --> E{message source}
     E -- OMC_SUBJECT<br/>OMC_MESSAGE --> F[✍️ use overrides verbatim]
     E -- none --> G[💬 Ollama<br/>→ OpenAI-compatible<br/>→ update]
-    F --> H[🔑 sign<br/>software key or FIDO2]
-    G --> H
+    style D stroke:#db2777,stroke-width:2px
+```
+
+```mermaid
+flowchart LR
+    F[✍️ use overrides verbatim] --> H[🔑 sign<br/>software key or FIDO2]
+    G[💬 Ollama<br/>→ OpenAI-compatible<br/>→ update] --> H
     H --> I[📝 commit<br/>signed when a key is usable]
-    I --> J[🏷️ pull upstream tags<br/>best effort]
+    style H stroke:#7c3aed,stroke-width:2px
+```
+
+```mermaid
+flowchart LR
+    I[📝 commit<br/>signed when a key is usable] --> J[🏷️ pull upstream tags<br/>best effort]
     J --> K[⬆️ bump semver patch<br/>or OMC_TAG]
     K --> L[🏷️ annotated + SSH-signed tag]
-    L --> M{OMC_PUSH_KEY_PATH?}
+```
+
+```mermaid
+flowchart LR
+    L[🏷️ annotated + SSH-signed tag] --> M{OMC_PUSH_KEY_PATH?}
     M -- set --> N[🚀 push branch + tags]
     M -- unset / failed --> O([✅ done · local work intact])
     N --> O
-    style D stroke:#db2777,stroke-width:2px
-    style H stroke:#7c3aed,stroke-width:2px
     style M stroke:#f59e0b,stroke-width:2px
 ```
 
