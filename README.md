@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/commits-SSH_signed-8B5CF6?style=for-the-badge&logo=openssh&logoColor=white" alt="SSH signed commits">
   <img src="https://img.shields.io/badge/FIDO2-ready-22D3EE?style=for-the-badge&logo=yubico&logoColor=white" alt="FIDO2 security keys">
   <img src="https://img.shields.io/badge/flags-0-EC4899?style=for-the-badge&logo=gnubash&logoColor=white" alt="Zero CLI flags">
-  <img src="https://img.shields.io/badge/releases-70-3FB950?style=for-the-badge&logo=git&logoColor=white" alt="70 tagged releases">
+  <img src="https://img.shields.io/badge/releases-71-3FB950?style=for-the-badge&logo=git&logoColor=white" alt="71 tagged releases">
   <a href="https://pkg.go.dev/paepcke.de/omc"><img src="https://pkg.go.dev/badge/paepcke.de/omc.svg" alt="Go Reference"></a>
   <a href="https://goreportcard.com/report/paepcke.de/omc"><img src="https://goreportcard.com/badge/paepcke.de/omc" alt="Go Report Card"></a>
 </p>
@@ -22,7 +22,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/established-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/established-light.svg">
-  <img src="docs/established-light.svg" width="100%" alt="omc: established in 2026, 70 tagged releases, v0.1.68, one static binary and zero flags">
+  <img src="docs/established-light.svg" width="100%" alt="omc: established in 2026, 71 tagged releases, v0.1.69, one static binary and zero flags">
 </picture>
 
 <h1 align="center">omc</h1>
@@ -115,7 +115,7 @@ sudo install -m0755 omc /usr/local/bin/
 ## 🧭 One command, seven steps
 
 ```mermaid
-flowchart LR
+flowchart TD
     A([inside a git repository]) --> B[📥 stage all<br/>git add -A]
     B --> C[🔍 read the diff<br/>HEAD tree → index]
     C --> D{nothing changed?}
@@ -124,7 +124,7 @@ flowchart LR
 ```
 
 ```mermaid
-flowchart LR
+flowchart TD
     D{nothing changed?} -- no --> E{message source}
     E -- OMC_SUBJECT<br/>OMC_MESSAGE --> F[✍️ use overrides verbatim]
     E -- none --> G[💬 Ollama<br/>→ OpenAI-compatible<br/>→ update]
@@ -132,7 +132,7 @@ flowchart LR
 ```
 
 ```mermaid
-flowchart LR
+flowchart TD
     F[✍️ use overrides verbatim] --> H[🔑 sign<br/>software key or FIDO2]
     G[💬 Ollama<br/>→ OpenAI-compatible<br/>→ update] --> H
     H --> I[📝 commit<br/>signed when a key is usable]
@@ -140,14 +140,14 @@ flowchart LR
 ```
 
 ```mermaid
-flowchart LR
+flowchart TD
     I[📝 commit<br/>signed when a key is usable] --> J[🏷️ pull upstream tags<br/>best effort]
     J --> K[⬆️ bump semver patch<br/>or OMC_TAG]
     K --> L[🏷️ annotated + SSH-signed tag]
 ```
 
 ```mermaid
-flowchart LR
+flowchart TD
     L[🏷️ annotated + SSH-signed tag] --> M{OMC_PUSH_KEY_PATH?}
     M -- set --> N[🚀 push branch + tags]
     M -- unset / failed --> O([✅ done · local work intact])
@@ -173,7 +173,7 @@ Author: you <you@example.com>
      U1NIU0lHAAAAAQAAADMAAAALc3NoLWVk...
      -----END SSH SIGNATURE-----
 
-tag v0.1.68
+tag v0.1.69
 Tagger: you <you@example.com>
 
     fix: harden login against timing attacks
@@ -186,7 +186,7 @@ Verify any of it with stock git:
 
 ```console
 $ git verify-commit HEAD
-$ git tag -v v0.1.68
+$ git tag -v v0.1.69
 ```
 
 No dashboards, no service, no lock-in: your existing remote and your existing
@@ -374,7 +374,7 @@ carries the same signature over its canonical payload.
 ```console
 $ git log --show-signature -1
 $ git verify-commit HEAD
-$ git tag -v v0.1.68
+$ git tag -v v0.1.69
 ```
 
 ### Software keys
@@ -454,7 +454,7 @@ it a signing key with no push rights: it can author and sign, you review the
 object and publish with your own key.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[🤖 coding agent] -- OMC_SIGN_KEY_PATH<br/>sign only --> B[Signed commit + tag]
     B -- review the signed object --> C[🧑 you]
     C -- OMC_PUSH_KEY_PATH<br/>publish only --> D[(remote)]
