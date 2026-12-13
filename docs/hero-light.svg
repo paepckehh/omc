@@ -1,104 +1,195 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-label="omc hero banner: one command, zero flags, and a dashboard showing stage, diff, describe, sign, commit, tag and push">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#f8faff"/><stop offset="0.55" stop-color="#eef3fc"/><stop offset="1" stop-color="#e8eef9"/>
-  </linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f8fafd"/>
-  </linearGradient>
-  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0.2" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/>
-  </linearGradient>
-  <linearGradient id="accentline" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#5b5ff0"/><stop offset="1" stop-color="#0891b2"/>
-  </linearGradient>
-  <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
-    <stop offset="0" stop-color="#5b5ff0" stop-opacity="0.16"/><stop offset="1" stop-color="#5b5ff0" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
-    <stop offset="0" stop-color="#0891b2" stop-opacity="0.12"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/>
-  </radialGradient>
-  <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
-    <feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#1b2a4a" flood-opacity="0.16"/>
-  </filter>
-  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-    <circle cx="1" cy="1" r="1" fill="#0b1220" opacity="0.045"/>
-  </pattern>
-  <clipPath id="panelClip"><rect x="648" y="64" width="688" height="480" rx="18"/></clipPath>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" role="img" aria-labelledby="title desc">
+  <title id="title">omc: one command, zero flags, every commit described, signed, semver-tagged and pushed</title>
+  <desc id="desc">A terminal command expands into a release pipeline: stage, diff, describe, sign, commit, tag and push, with a signer gopher and a real commit receipt.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset=".55" stop-color="#eef2ff"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset=".45" stop-color="#0891b2"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset=".2" stop-color="#4f46e5"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="topline" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f46e5" stop-opacity=".95"/><stop offset=".55" stop-color="#0891b2" stop-opacity=".7"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".85"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="ga" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#818cf8" stop-opacity=".34"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22d3ee" stop-opacity=".26"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gc" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a78bfa" stop-opacity=".22"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#0f172a" opacity=".055"/></pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.16"/></filter>
+    <clipPath id="nameclip"><text x="154" y="126" class="sans" font-size="64" font-weight="900" letter-spacing="-2.4">omc</text></clipPath>
+    <style>
+      .sans { font-family: Inter, 'Avenir Next', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1400" height="600" fill="url(#bg)"/>
+  <rect width="1400" height="600" fill="url(#dots)"/>
+  <g>
+    <ellipse cx="180" cy="20" rx="380" ry="260" fill="url(#ga)"><animate attributeName="opacity" values=".55;.95;.55" dur="9s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="1340" cy="120" rx="360" ry="280" fill="url(#gb)"><animate attributeName="opacity" values=".95;.5;.95" dur="12s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="760" cy="610" rx="420" ry="220" fill="url(#gc)"><animate attributeName="opacity" values=".35;.75;.35" dur="10s" repeatCount="indefinite"/></ellipse>
+  </g>
 
-<rect width="1400" height="600" fill="url(#bg)"/>
-<rect width="1400" height="600" fill="url(#grid)"/>
-<circle cx="140" cy="60" r="430" fill="url(#glowA)"/>
-<circle cx="1290" cy="560" r="420" fill="url(#glowB)"/>
+  <!-- brand lockup -->
+  <g>
+    <rect x="72" y="62" width="62" height="62" rx="18" fill="url(#tile)"/>
+    <path d="M88 93 H118" stroke="#04060d" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="103" cy="93" r="15" fill="#04060d"/>
+    <path d="M97 93l4 4 7-8" fill="none" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="154" y="126" class="sans" font-size="64" font-weight="900" letter-spacing="-2.4" fill="url(#brand)">omc</text>
+    <g clip-path="url(#nameclip)"><rect x="-160" y="60" width="90" height="80" fill="url(#shine)"><animate attributeName="x" values="-160;-160;340" keyTimes="0;.72;1" dur="7s" repeatCount="indefinite"/></rect></g>
+    <text x="156" y="148" class="sans" font-size="12.5" font-weight="700" letter-spacing="4.2" fill="#475569">OH-MY-COMMIT</text>
+  </g>
 
-<g>
-  <rect x="64" y="64" width="76" height="76" rx="20" fill="url(#brand)"/>
-  <path d="M78 102h48" fill="none" stroke="#04060d" stroke-width="6.4" stroke-linecap="round"/>
-  <circle cx="102" cy="102" r="15" fill="#04060d"/>
-  <path d="M95.6 102.4l4.6 4.7 8.8-9.7" fill="none" stroke="#67e8f9" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="224" class="sans" font-size="38" font-weight="800" letter-spacing="-1.1" fill="#0f172a">One command.</text>
+  <text x="72" y="266" class="sans" font-size="38" font-weight="800" letter-spacing="-1.1" fill="url(#brand)">Zero flags.</text>
+  <text x="72" y="296" class="sans" font-size="17.5" fill="#475569">Stage, describe, sign, tag and push in one run.</text>
+  <text x="72" y="319" class="sans" font-size="17.5" fill="#475569">Pure Go, one static binary, no git at runtime.</text>
+
+  <rect x="72" y="318" width="88" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="116.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">pure Go</text>
+    <rect x="170" y="318" width="126" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="233.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">no git binary</text>
+    <rect x="306" y="318" width="108" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="360.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">SSH signed</text>
+    <rect x="424" y="318" width="76" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="462.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">FIDO2</text>
+    <rect x="510" y="318" width="100" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="560.0" y="338" text-anchor="middle" class="sans" font-size="12.5" fill="#475569">zero flags</text>
+
+  <!-- command box -->
+  <g filter="url(#shadow)">
+    <rect x="72" y="368" width="452" height="104" rx="18" fill="#0f172a" stroke="#cbd5e1" stroke-width="1.2"/>
+    <rect x="88" y="384" width="8" height="8" rx="2" fill="#b91c1c" opacity=".85"/>
+    <text x="104" y="394" class="mono" font-size="10.5" fill="#475569">inside any git repository</text>
+    <text x="94" y="444" class="mono" font-size="34" font-weight="700"><tspan fill="#15803d">$ </tspan><tspan fill="#e2e8f0">omc</tspan></text>
+    <rect x="224" y="418" width="15" height="30" rx="2" fill="#0891b2" opacity=".9"><animate attributeName="opacity" values=".9;.9;0;0" keyTimes="0;.5;.55;1" dur="1.2s" repeatCount="indefinite"/></rect>
+    <text x="500" y="402" text-anchor="end" class="mono" font-size="11" fill="#0891b2">v0.1.65</text>
+  </g>
+  <text x="72" y="504" class="mono" font-size="12.5" fill="#0891b2">signed commit · annotated tag · optional push</text>
+  <text x="72" y="548" class="sans" font-size="13" fill="#64748b"><tspan font-weight="800" fill="#0f172a">1</tspan> static binary   <tspan font-weight="800" fill="#0f172a">0</tspan> flags to remember   <tspan font-weight="800" fill="#0f172a">7</tspan> steps automated</text>
+
+  <!-- pipeline card -->
+  <g filter="url(#shadow)">
+    <rect x="660" y="44" width="680" height="512" rx="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+    <rect x="660" y="44" width="680" height="512" rx="26" fill="none" stroke="url(#topline)" stroke-width="1.6"/>
+  </g>
+  <rect x="684" y="62" width="632" height="4" rx="2" fill="url(#topline)"/>
+  <text x="684" y="94" class="sans" font-size="15.5" font-weight="700" fill="#0f172a">release pipeline</text>
+  <text x="684" y="114" class="mono" font-size="11" fill="#475569">every commit leaves a receipt</text>
+  <g>
+    <circle cx="1240" cy="92" r="4.5" fill="#15803d"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="1254" y="96" class="mono" font-size="10.5" font-weight="700" fill="#15803d" letter-spacing=".6">SIGNED · TAGGED</text>
+  </g>
+
+  <line x1="700" y1="128" x2="700" y2="428" stroke="#e2e8f0" stroke-width="2"/>
+  <circle r="3.6" fill="#0891b2"><animateMotion dur="6.5s" repeatCount="indefinite" path="M700 128 L700 428"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="6.5s" repeatCount="indefinite"/></circle>
+
+
+    <g>
+      <circle cx="700" cy="128" r="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="700" y="133" text-anchor="middle" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="15">📥</text>
+      <text x="730" y="133" class="sans" font-size="15.5" font-weight="650" fill="#0f172a">stage all</text>
+      <text x="1254" y="133" text-anchor="end" class="mono" font-size="11.5" fill="#475569">git add -A</text>
+      <g>
+        <rect x="1274" y="118" width="52" height="20" rx="10" fill="#15803d" fill-opacity=".12" stroke="#15803d" stroke-width="1"/>
+        <path d="M1284 128l3.4 3.4 6.2-7" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <animate attributeName="opacity" values=".25;1;1;.25" keyTimes="0;.12;.82;1" dur="7s" begin="0.00s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <g>
+      <circle cx="700" cy="178" r="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="700" y="183" text-anchor="middle" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="15">🔍</text>
+      <text x="730" y="183" class="sans" font-size="15.5" font-weight="650" fill="#0f172a">read the diff</text>
+      <text x="1254" y="183" text-anchor="end" class="mono" font-size="11.5" fill="#475569">HEAD tree → index</text>
+      <g>
+        <rect x="1274" y="168" width="52" height="20" rx="10" fill="#15803d" fill-opacity=".12" stroke="#15803d" stroke-width="1"/>
+        <path d="M1284 178l3.4 3.4 6.2-7" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <animate attributeName="opacity" values=".25;1;1;.25" keyTimes="0;.12;.82;1" dur="7s" begin="0.85s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <g>
+      <circle cx="700" cy="228" r="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="700" y="233" text-anchor="middle" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="15">💬</text>
+      <text x="730" y="233" class="sans" font-size="15.5" font-weight="650" fill="#0f172a">describe</text>
+      <text x="1254" y="233" text-anchor="end" class="mono" font-size="11.5" fill="#475569">Ollama → OpenAI → update</text>
+      <g>
+        <rect x="1274" y="218" width="52" height="20" rx="10" fill="#15803d" fill-opacity=".12" stroke="#15803d" stroke-width="1"/>
+        <path d="M1284 228l3.4 3.4 6.2-7" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <animate attributeName="opacity" values=".25;1;1;.25" keyTimes="0;.12;.82;1" dur="7s" begin="1.70s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <g>
+      <circle cx="700" cy="278" r="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="700" y="283" text-anchor="middle" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="15">🔑</text>
+      <text x="730" y="283" class="sans" font-size="15.5" font-weight="650" fill="#0f172a">sign</text>
+      <text x="1254" y="283" text-anchor="end" class="mono" font-size="11.5" fill="#475569">ssh-ed25519 · FIDO2 touch</text>
+      <g>
+        <rect x="1274" y="268" width="52" height="20" rx="10" fill="#15803d" fill-opacity=".12" stroke="#15803d" stroke-width="1"/>
+        <path d="M1284 278l3.4 3.4 6.2-7" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <animate attributeName="opacity" values=".25;1;1;.25" keyTimes="0;.12;.82;1" dur="7s" begin="2.55s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <g>
+      <circle cx="700" cy="328" r="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="700" y="333" text-anchor="middle" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="15">📝</text>
+      <text x="730" y="333" class="sans" font-size="15.5" font-weight="650" fill="#0f172a">commit</text>
+      <text x="1254" y="333" text-anchor="end" class="mono" font-size="11.5" fill="#475569">hash 7ed5573 · signed</text>
+      <g>
+        <rect x="1274" y="318" width="52" height="20" rx="10" fill="#15803d" fill-opacity=".12" stroke="#15803d" stroke-width="1"/>
+        <path d="M1284 328l3.4 3.4 6.2-7" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <animate attributeName="opacity" values=".25;1;1;.25" keyTimes="0;.12;.82;1" dur="7s" begin="3.40s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <g>
+      <circle cx="700" cy="378" r="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="700" y="383" text-anchor="middle" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="15">🏷️</text>
+      <text x="730" y="383" class="sans" font-size="15.5" font-weight="650" fill="#0f172a">tag</text>
+      <text x="1254" y="383" text-anchor="end" class="mono" font-size="11.5" fill="#475569">v0.1.65 · annotated</text>
+      <g>
+        <rect x="1274" y="368" width="52" height="20" rx="10" fill="#15803d" fill-opacity=".12" stroke="#15803d" stroke-width="1"/>
+        <path d="M1284 378l3.4 3.4 6.2-7" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <animate attributeName="opacity" values=".25;1;1;.25" keyTimes="0;.12;.82;1" dur="7s" begin="4.25s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <g>
+      <circle cx="700" cy="428" r="16" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="700" y="433" text-anchor="middle" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif" font-size="15">🚀</text>
+      <text x="730" y="433" class="sans" font-size="15.5" font-weight="650" fill="#0f172a">push</text>
+      <text x="1254" y="433" text-anchor="end" class="mono" font-size="11.5" fill="#475569">origin/main · tags</text>
+      <g>
+        <rect x="1274" y="418" width="52" height="20" rx="10" fill="#15803d" fill-opacity=".12" stroke="#15803d" stroke-width="1"/>
+        <path d="M1284 428l3.4 3.4 6.2-7" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <animate attributeName="opacity" values=".25;1;1;.25" keyTimes="0;.12;.82;1" dur="7s" begin="5.10s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+  <!-- receipt strip -->
+  <g>
+    <rect x="684" y="454" width="354" height="54" rx="13" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="702" y="476" class="mono" font-size="10.5" fill="#475569">commit 7ed5573 · tag v0.1.65</text>
+    <text x="702" y="495" class="mono" font-size="10.5" fill="#15803d">signed=true · pushed=origin/main</text>
+    <circle cx="1015" cy="481" r="12" fill="#15803d" fill-opacity=".12" stroke="#15803d" stroke-width="1"/>
+    <path d="M1009 481l4 4 8-9" fill="none" stroke="#15803d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- gopher -->
+
+<g transform="translate(536 352) scale(.80)">
+  <circle cx="60" cy="62" r="56" fill="#ffffff" stroke="#4f46e5" stroke-width="3"/>
+  <circle cx="60" cy="62" r="56" fill="none" stroke="#0891b2" stroke-width="1.2" opacity=".7"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5.5s" repeatCount="indefinite"/>
+    <path d="M33 58 Q29 22 60 22 Q91 22 87 58 L90 92 Q90 104 78 104 H42 Q30 104 30 92 Z" fill="#4f46e5" stroke="#312e81" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="34" cy="32" r="8" fill="#f9a8d4" stroke="#312e81" stroke-width="2"/>
+    <circle cx="86" cy="32" r="8" fill="#f9a8d4" stroke="#312e81" stroke-width="2"/>
+    <ellipse cx="60" cy="84" rx="19" ry="14" fill="#e0e7ff"/>
+    <ellipse cx="48" cy="52" rx="7" ry="10" fill="#fff"><animate attributeName="ry" values="10;10;1.2;10" keyTimes="0;.9;.94;1" dur="5.6s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="72" cy="52" rx="7" ry="10" fill="#fff"><animate attributeName="ry" values="10;10;1.2;10" keyTimes="0;.9;.94;1" dur="6.4s" repeatCount="indefinite"/></ellipse>
+    <circle cx="48.4" cy="56" r="2.5" fill="#1f2937"><animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.94;1" dur="5.6s" repeatCount="indefinite"/></circle>
+    <circle cx="71.6" cy="56" r="2.5" fill="#1f2937"><animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.94;1" dur="6.4s" repeatCount="indefinite"/></circle>
+    <ellipse cx="60" cy="62" rx="4.4" ry="2.8" fill="#4338ca"/>
+    <path d="M55.5 67 H60 V77 H55.5 Z M60 67 H64.5 V77 H60 Z" fill="#fff"/>
+    <path d="M20 62 L28 74 L44 82 L28 84 L14 74 Z" fill="#0891b2" stroke="#0e7490" stroke-width="2"/>
+    <path d="M24 74 L30 76 L41 70" fill="none" stroke="#a7f3d0" stroke-width="2.6" stroke-linecap="round"/>
+    <g transform="translate(90 56) rotate(-10)">
+      <rect width="15" height="30" rx="5" fill="#fbbf24" stroke="#b45309" stroke-width="1.6"/>
+      <circle cx="7.5" cy="9" r="3.6" fill="#78350f"/>
+      <circle cx="7.5" cy="9" r="6.4" fill="none" stroke="#fef3c7" stroke-width="1.2"><animate attributeName="r" values="6.4;11;6.4" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0;.9" dur="2.6s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
 </g>
-<text x="160" y="118" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.6" fill="#0b1220">omc</text>
-<text x="161" y="143" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="4.4" fill="#55607a">OH-MY-COMMIT</text>
 
-<text x="64" y="206" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="-0.8" fill="#0b1220">One command. Zero flags.</text>
-<text x="64" y="238" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#55607a">Every commit described, signed,</text>
-<text x="64" y="263" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#55607a">semver-tagged and pushed.</text>
-
-<rect x="64" y="286" width="74" height="30" rx="15" fill="#f1f5fc" stroke="#d5ddea" stroke-width="1"/><text x="101" y="306" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#55607a">pure Go</text>
-<rect x="147" y="286" width="112" height="30" rx="15" fill="#f1f5fc" stroke="#d5ddea" stroke-width="1"/><text x="203" y="306" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#55607a">no git binary</text>
-<rect x="268" y="286" width="96" height="30" rx="15" fill="#f1f5fc" stroke="#d5ddea" stroke-width="1"/><text x="316" y="306" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#55607a">SSH signed</text>
-<rect x="373" y="286" width="94" height="30" rx="15" fill="#f1f5fc" stroke="#d5ddea" stroke-width="1"/><text x="420" y="306" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#55607a">zero flags</text>
-
-<text x="64" y="356" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.6" fill="#7b8598">EQUIVALENT OF</text>
-<rect x="64" y="368" width="524" height="118" rx="12" fill="#f3f7fd" stroke="#d5ddea" stroke-width="1"/>
-<rect x="64" y="368" width="4" height="118" rx="2" fill="url(#accentline)"/>
-<text x="88" y="394" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0b1220">git add -A</text>
-<text x="88" y="416" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0b1220">git commit -S -am &quot;&lt;generated&gt;&quot;</text>
-<text x="88" y="438" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0b1220">git tag -s v0.1.53 -m &#x22;&lt;subject&gt;&#x22;</text>
-<text x="88" y="460" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#0b1220">git push &amp;&amp; git push --tags</text>
-
-<circle cx="72" cy="510" r="8" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1.2"/>
-<path d="M68.4 510l2.6 2.6 4.8-5.4" fill="none" stroke="#15803d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="90" y="514" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#55607a">Always degrades, never blocks. Local work is never lost.</text>
-
-<g filter="url(#shadow)">
-  <rect x="648" y="64" width="688" height="480" rx="18" fill="url(#panel)" stroke="#d5ddea" stroke-width="1.2"/>
-</g>
-<g clip-path="url(#panelClip)">
-  <rect x="648" y="64" width="688" height="38" fill="#ffffff"/>
-  <rect x="648" y="64" width="688" height="38" fill="#ffffff" opacity="0.55"/>
-  <line x1="648" y1="102" x2="1336" y2="102" stroke="#e6ebf3" stroke-width="1"/>
-  <circle cx="670" cy="83" r="5" fill="#ff5f56"/>
-  <circle cx="688" cy="83" r="5" fill="#ffbd2e"/>
-  <circle cx="706" cy="83" r="5" fill="#27c93f"/>
-  <text x="992" y="87.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7b8598">omc — zero flags, signed, tagged, pushed</text>
-  <rect x="1262" y="72" width="58" height="22" rx="11" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1"/>
-  <text x="1291" y="87.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#15803d">v0.1.53</text>
-
-  <rect x="672" y="120" width="640" height="84" rx="12" fill="#f3f7fd" stroke="#5b5ff0" stroke-width="1.3"/>
-  <text x="694" y="152" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700"><tspan fill="#15803d">$ </tspan><tspan fill="#0b1220">omc</tspan></text>
-  <text x="694" y="174" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#55607a"># no arguments · environment only · runs from any subdirectory</text>
-  <text x="694" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5b5ff0"># stage → diff → describe → sign → commit → tag → push</text>
-
-<circle cx="686" cy="233" r="9" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1.2"/><path d="M682 233l3 3 5.5-6" fill="none" stroke="#15803d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="706" y="238" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0b1220">stage all</text><text x="1246" y="238" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#55607a">git add -A</text><rect x="1262" y="224" width="38" height="19" rx="9.5" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1"/><text x="1281" y="237.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#15803d">OK</text>
-<line x1="686" y1="242" x2="686" y2="263" stroke="#d5ddea" stroke-width="1.4"/>
-<circle cx="686" cy="271" r="9" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1.2"/><path d="M682 271l3 3 5.5-6" fill="none" stroke="#15803d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="706" y="276" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0b1220">read diff</text><text x="1246" y="276" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#55607a">HEAD tree → index</text><rect x="1262" y="262" width="38" height="19" rx="9.5" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1"/><text x="1281" y="275.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#15803d">OK</text>
-<line x1="686" y1="280" x2="686" y2="301" stroke="#d5ddea" stroke-width="1.4"/>
-<circle cx="686" cy="309" r="9" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1.2"/><path d="M682 309l3 3 5.5-6" fill="none" stroke="#15803d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="706" y="314" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0b1220">describe</text><text x="1246" y="314" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#55607a">Ollama → OpenAI → update</text><rect x="1262" y="300" width="38" height="19" rx="9.5" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1"/><text x="1281" y="313.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#15803d">OK</text>
-<line x1="686" y1="318" x2="686" y2="339" stroke="#d5ddea" stroke-width="1.4"/>
-<circle cx="686" cy="347" r="9" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1.2"/><path d="M682 347l3 3 5.5-6" fill="none" stroke="#15803d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="706" y="352" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0b1220">sign</text><text x="1246" y="352" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#55607a">ssh-ed25519 · FIDO2 touch</text><rect x="1262" y="338" width="38" height="19" rx="9.5" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1"/><text x="1281" y="351.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#15803d">OK</text>
-<line x1="686" y1="356" x2="686" y2="377" stroke="#d5ddea" stroke-width="1.4"/>
-<circle cx="686" cy="385" r="9" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1.2"/><path d="M682 385l3 3 5.5-6" fill="none" stroke="#15803d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="706" y="390" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0b1220">commit</text><text x="1246" y="390" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#55607a">7ed5573 · signed</text><rect x="1262" y="376" width="38" height="19" rx="9.5" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1"/><text x="1281" y="389.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#15803d">OK</text>
-<line x1="686" y1="394" x2="686" y2="415" stroke="#d5ddea" stroke-width="1.4"/>
-<circle cx="686" cy="423" r="9" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1.2"/><path d="M682 423l3 3 5.5-6" fill="none" stroke="#15803d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="706" y="428" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0b1220">tag</text><text x="1246" y="428" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#55607a">v0.1.53 · signed</text><rect x="1262" y="414" width="38" height="19" rx="9.5" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1"/><text x="1281" y="427.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#15803d">OK</text>
-<line x1="686" y1="432" x2="686" y2="453" stroke="#d5ddea" stroke-width="1.4"/>
-<circle cx="686" cy="461" r="9" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1.2"/><path d="M682 461l3 3 5.5-6" fill="none" stroke="#15803d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="706" y="466" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#0b1220">push</text><text x="1246" y="466" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#55607a">origin/main · tags</text><rect x="1262" y="452" width="38" height="19" rx="9.5" fill="#e9f7ee" stroke="#b7e0c4" stroke-width="1"/><text x="1281" y="465.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#15803d">OK</text>
-
-  <line x1="672" y1="500" x2="1312" y2="500" stroke="#e6ebf3" stroke-width="1"/>
-  <text x="672" y="524" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#55607a"><tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">1</tspan> static binary</text>
-  <text x="820" y="524" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#55607a"><tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">0</tspan> flags to remember</text>
-  <text x="992" y="524" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#55607a"><tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#0b1220">7</tspan> steps automated</text>
-  <text x="1180" y="524" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#15803d">signed · tagged · pushed</text>
-</g>
+  <text x="660" y="586" class="sans" font-size="11.5" fill="#64748b" text-anchor="middle">always degrades, never blocks — local work is never lost</text>
 </svg>

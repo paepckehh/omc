@@ -107,13 +107,17 @@ internal/version/     Version string: hardwired semver, overridable via linker -
 docs/branding/        icon (omc-icon.svg), transparent mark (omc-mark.svg),
                       brand sheet (palette, geometry, usage); the icon heads
                       README.md
-docs/hero-dark.svg    dark-theme README banner: brand lockup, value chips,
-docs/hero-light.svg   pipeline dashboard, command box; light twin same layout.
-                      README.md selects them with <picture>/prefers-color-scheme
+docs/hero-dark.svg    dark-theme animated README banner: brand lockup, value
+docs/hero-light.svg   chips, command box and live release pipeline; light twin
+                      same geometry. README.md selects them with
+                      <picture>/prefers-color-scheme
 docs/established-*.svg theme-aware "established" strip under the README nav:
                       release count, current version, zero-flag promise.
-docs/screenshots/     terminal captures used by README.md; run.svg is a
-                      verbatim capture of a real signed run
+docs/gophers/         four SMIL-animated mascot SVGs: Indexer (stage),
+                      Scribe (message), Warden (sign/touch), Pilot (tag/push)
+docs/screenshots/     terminal captures used by README.md; all four are real
+                      ANSI runs rendered as SVG (minimal run, AI full pipeline,
+                      FIDO2 countdown, non-TTY CI mode).
 ```
 
 ## Output contract

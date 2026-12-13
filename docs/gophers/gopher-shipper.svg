@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="190" viewBox="0 0 200 190" role="img" aria-labelledby="t d">
+  <title id="t">Shipper gopher: tags the release and pushes it</title>
+  <desc id="d">A gopher in an indigo medallion with a pilot cap, holding a semver release tag while a paper plane climbs away.</desc>
+  <defs>
+    <radialGradient id="tint" cx=".5" cy=".4" r=".7">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="tag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6.4s" repeatCount="indefinite"/>
+    <circle cx="100" cy="94" r="78" fill="#0a1020"/>
+    <circle cx="100" cy="94" r="78" fill="url(#tint)"/>
+    <circle cx="100" cy="94" r="78" fill="none" stroke="url(#ring)" stroke-width="2.5"/>
+    <g filter="url(#soft)">
+      <path d="M112 108 Q122 110 132 96" fill="none" stroke="#3730a3" stroke-width="12" stroke-linecap="round"/>
+      <path d="M112 108 Q122 110 132 96" fill="none" stroke="#a5b4fc" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="72" cy="166" rx="13" ry="5" fill="#3730a3"/>
+      <ellipse cx="108" cy="166" rx="13" ry="5" fill="#3730a3"/>
+      <path d="M56 92 Q48 38 90 38 Q132 38 124 92 L130 146 Q130 166 110 166 H70 Q50 166 50 146 Z" fill="#a5b4fc" stroke="#3730a3" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="58" cy="48" r="9" fill="#f9a8d4" stroke="#3730a3" stroke-width="2.5"/>
+      <circle cx="124" cy="48" r="9" fill="#f9a8d4" stroke="#3730a3" stroke-width="2.5"/>
+      <ellipse cx="90" cy="144" rx="27" ry="20" fill="#e0e7ff"/>
+      <ellipse cx="77" cy="82" rx="9.5" ry="13" fill="#fff">
+        <animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.9;.94;1" dur="5.9s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="103" cy="82" rx="9.5" ry="13" fill="#fff">
+        <animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.9;.94;1" dur="6.8s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle cx="77.5" cy="87" r="3.3" fill="#1f2937">
+        <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.94;1" dur="5.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="102.5" cy="87" r="3.3" fill="#1f2937">
+        <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.94;1" dur="6.8s" repeatCount="indefinite"/>
+      </circle>
+      <ellipse cx="90" cy="94" rx="5.5" ry="3.5" fill="#4338ca"/>
+      <path d="M84.5 99 H90 V112 H84.5 Z M90 99 H95.5 V112 H90 Z" fill="#fff"/>
+    </g>
+    <g filter="url(#soft)">
+      <path d="M56 54 Q58 24 90 24 Q122 24 124 54 Q90 44 56 54 Z" fill="#1e3a8a" stroke="#1e1b4b" stroke-width="2.2"/>
+      <path d="M54 54 Q90 42 126 54 Q126 60 118 60 H62 Q54 60 54 54 Z" fill="#0e7490"/>
+      <path d="M74 34 L90 26 L106 34 L90 38 Z" fill="#fbbf24"/>
+      <circle cx="90" cy="33" r="3" fill="#fef3c7"/>
+    </g>
+    <g transform="translate(10 112) rotate(-6)" filter="url(#soft)">
+      <path d="M0 4 Q0 0 4 0 H54 L68 14 L54 28 H4 Q0 28 0 24 Z" fill="url(#tag)" stroke="#0c4a6e" stroke-width="2"/>
+      <circle cx="9" cy="14" r="4" fill="#0a1020"/>
+      <text x="24" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#06202b">v1.0.0</text>
+    </g>
+    <g transform="translate(140 78)" filter="url(#soft)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 8;14 -10;0 8" dur="4.8s" repeatCount="indefinite"/>
+        <path d="M0 12 L40 0 L24 26 L14 14 Z" fill="#e0f2fe" stroke="#0e7490" stroke-width="1.8"/>
+        <path d="M14 14 L40 0 L24 10 Z" fill="#22d3ee"/>
+      </g>
+      <path d="M-16 26 H2 M-10 32 H6" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+    </g>
+    <g fill="#fbbf24">
+      <circle cx="172" cy="44" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="158" cy="58" r="1.4"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+</svg>

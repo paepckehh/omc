@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="190" viewBox="0 0 200 190" role="img" aria-labelledby="t d">
+  <title id="t">Stager gopher: gathers every change into the index</title>
+  <desc id="d">A gopher in an indigo medallion holding a stack of staged file cards with a green check.</desc>
+  <defs>
+    <radialGradient id="tint" cx=".5" cy=".4" r=".7">
+      <stop offset="0" stop-color="#6366f1" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6s" repeatCount="indefinite"/>
+    <circle cx="100" cy="94" r="78" fill="#0a1020"/>
+    <circle cx="100" cy="94" r="78" fill="url(#tint)"/>
+    <circle cx="100" cy="94" r="78" fill="none" stroke="url(#ring)" stroke-width="2.5"/>
+    <g filter="url(#soft)">
+      <path d="M64 92 L40 114 L56 156 L88 156 Z" fill="#1e1b4b" opacity=".55"/>
+      <path d="M112 106 Q122 108 132 94" fill="none" stroke="#3730a3" stroke-width="12" stroke-linecap="round"/>
+      <path d="M112 106 Q122 108 132 94" fill="none" stroke="#a5b4fc" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="72" cy="166" rx="13" ry="5" fill="#3730a3"/>
+      <ellipse cx="108" cy="166" rx="13" ry="5" fill="#3730a3"/>
+      <path d="M56 92 Q48 38 90 38 Q132 38 124 92 L130 146 Q130 166 110 166 H70 Q50 166 50 146 Z" fill="#a5b4fc" stroke="#3730a3" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="58" cy="48" r="9" fill="#f9a8d4" stroke="#3730a3" stroke-width="2.5"/>
+      <circle cx="124" cy="48" r="9" fill="#f9a8d4" stroke="#3730a3" stroke-width="2.5"/>
+      <ellipse cx="90" cy="144" rx="27" ry="20" fill="#e0e7ff"/>
+      <ellipse cx="77" cy="82" rx="9.5" ry="13" fill="#fff">
+        <animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.9;.94;1" dur="5.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="103" cy="82" rx="9.5" ry="13" fill="#fff">
+        <animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.9;.94;1" dur="6.1s" repeatCount="indefinite"/>
+      </ellipse>
+      <circle cx="77.5" cy="87" r="3.3" fill="#1f2937">
+        <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.94;1" dur="5.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="102.5" cy="87" r="3.3" fill="#1f2937">
+        <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.94;1" dur="6.1s" repeatCount="indefinite"/>
+      </circle>
+      <ellipse cx="90" cy="94" rx="5.5" ry="3.5" fill="#4338ca"/>
+      <path d="M84.5 99 H90 V112 H84.5 Z M90 99 H95.5 V112 H90 Z" fill="#fff"/>
+      <path d="M52 80 Q90 24 128 80" fill="none" stroke="#22d3ee" stroke-width="3.2" opacity=".9"/>
+      <rect x="45" y="69" width="14" height="22" rx="7" fill="#22d3ee"/>
+      <rect x="121" y="69" width="14" height="22" rx="7" fill="#22d3ee"/>
+    </g>
+    <g transform="translate(6 112) scale(.92)" filter="url(#soft)">
+      <g transform="rotate(-2 26 38)">
+        <rect x="0" y="22" width="54" height="38" rx="7" fill="url(#card)" stroke="#3730a3" stroke-width="2"/>
+        <rect x="4" y="12" width="54" height="38" rx="7" fill="#c7d2fe" stroke="#3730a3" stroke-width="2"/>
+        <rect x="8" y="2" width="54" height="38" rx="7" fill="#e0e7ff" stroke="#3730a3" stroke-width="2"/>
+        <path d="M18 14 H42 M18 22 H50 M18 30 H36" stroke="#6366f1" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <circle cx="58" cy="10" r="12" fill="#123b2a" stroke="#34d399" stroke-width="2"/>
+      <path d="M52 10l4 4 8-9" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(150 132)" fill="#22d3ee">
+      <circle r="2.6"><animate attributeName="cy" values="0;-18;-36" dur="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle r="1.8" cx="-14"><animate attributeName="cy" values="0;-14;-28" dur="4.4s" begin="-1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="4.4s" begin="-1.6s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+</svg>
